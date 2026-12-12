@@ -1,12 +1,14 @@
 # 📦 GestorPRO — Front-end
 
-![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-8-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-1-5A29E4?style=for-the-badge&logo=axios&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-puro-663399?style=for-the-badge&logo=css&logoColor=white)
-![Node](https://img.shields.io/badge/Node-%E2%89%A522.22-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+<p align="center">
+  <img alt="React" src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black">
+  <img alt="Vite" src="https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white">
+  <img alt="React Router" src="https://img.shields.io/badge/React_Router-8-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white">
+  <img alt="Axios" src="https://img.shields.io/badge/Axios-1-5A29E4?style=for-the-badge&logo=axios&logoColor=white">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-puro-663399?style=for-the-badge&logo=css&logoColor=white">
+  <img alt="Node" src="https://img.shields.io/badge/Node-%E2%89%A522.22-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white">
+  <img alt="Vercel" src="https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white">
+</p>
 
 > Seu negócio em ordem, do fornecedor à prateleira.
 
