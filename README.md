@@ -1,4 +1,4 @@
-# 📦 GestorPRO — Front-end
+<h1 align="center">📦 GestorPRO — Front-end</h1>
 
 <p align="center">
   <img alt="React" src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black">
