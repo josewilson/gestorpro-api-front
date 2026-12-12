@@ -27,6 +27,7 @@ export default function Layout() {
         <nav>
           <NavLink to="/produtos"><Icone nome="caixa" />Produtos</NavLink>
           <NavLink to="/fornecedores"><Icone nome="caminhao" />Fornecedores</NavLink>
+          <NavLink to="/clientes"><Icone nome="pessoas" />Clientes</NavLink>
         </nav>
         <div className="usuario">
           <span className="avatar">{iniciais(usuario?.nome)}</span>
